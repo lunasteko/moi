@@ -3,56 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mon site personnel</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f9f9f9;
-      color: #333;
-      text-align: center;
-    }
-    header {
-      background: #4a90e2;
-      color: white;
-      padding: 2rem 1rem;
-    }
-    section {
-      padding: 2rem;
-    }
-    .card {
-      max-width: 600px;
-      margin: auto;
-      background: white;
-      padding: 2rem;
-      border-radius: 12px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    }
-  </style>
+  <title>Mon site perso – à la façon d’Aywen</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <header>
-    <h1>Bienvenue sur mon site 👋</h1>
-    <p>Je m'appelle [Ton Nom]</p>
-  </header>
-  <section>
-    <div class="card">
-      <h2>À propos de moi</h2>
-      <p>Je suis [ta profession ou domaine d’étude].  
-         Passionné(e) par [tes passions].</p>
-      
-      <h2>Compétences</h2>
-      <ul style="list-style:none; padding:0;">
-        <li>💻 Développement web</li>
-        <li>📊 Analyse de données</li>
-        <li>🎨 Design graphique</li>
+<body class="bg-gray-100 text-gray-900">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-xl font-bold">MonNom</div>
+      <ul class="flex space-x-6">
+        <li><a href="#videos" class="hover:text-pink-500">Vidéos</a></li>
+        <li><a href="#programmes" class="hover:text-pink-500">Programmes</a></li>
+        <li><a href="#stats" class="hover:text-pink-500">À propos</a></li>
+        <li><a href="#contact" class="hover:text-pink-500">Contact</a></li>
       </ul>
+    </div>
+  </nav>
 
-      <h2>Contact</h2>
-      <p>Email : <a href="mailto:tonemail@example.com">tonemail@example.com</a></p>
-      <p>GitHub : <a href="https://github.com/username" target="_blank">github.com/username</a></p>
+  <!-- Section "À propos" -->
+  <section class="container mx-auto px-4 pt-12 pb-8 text-center">
+    <h1 class="text-4xl font-bold mb-2">Je suis [Ton Nom]</h1>
+    <p class="text-xl text-pink-500 mb-4">Divertissement • Code & Tech • Entrepreneuriat</p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+      <!-- bloc vidéo exemple -->
+      <a href="#" class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://via.placeholder.com/150" alt="Vidéo 1" class="rounded mb-2">
+        <p class="text-sm">Mes vidéos "tech"</p>
+      </a>
+      <!-- autres blocs -->
+      <!-- .. -->
     </div>
   </section>
+
+  <!-- Section Programmes -->
+  <section id="programmes" class="container mx-auto px-4 py-8">
+    <h2 class="text-3xl font-semibold text-center mb-6">Mes programmes</h2>
+    <p class="text-center">Certains projets ne sont pas disponibles pour des raisons de droits ou de bugs, mais je travaille dessus !</p>
+    <div class="mt-4 text-center text-sm text-gray-500">Prochainement…</div>
+  </section>
+
+  <!-- Section À propos plus détaillée / Équipe -->
+  <section id="stats" class="container mx-auto px-4 py-8 bg-white rounded-lg shadow">
+    <h2 class="text-3xl font-semibold text-center mb-6">Mon équipe</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <!-- Membre exemple -->
+      <div>
+        <img src="https://via.placeholder.com/100" alt="Membre" class="mx-auto rounded-full mb-2">
+        <h3 class="font-medium">Alexandre</h3>
+        <p class="text-sm text-gray-600">Développeur</p>
+      </div>
+      <!-- autres membres -->
+    </div>
+  </section>
+
+  <!-- Section Contact / Footer informel -->
+  <footer id="contact" class="bg-gray-200 mt-8 py-6">
+    <div class="container mx-auto px-4 text-center">
+      <p class="mb-2">Codé avec ♥ par [Ton Nom]. Tous droits réservés.</p>
+      <p><a href="mailto:tonemail@example.com" class="text-pink-500 hover:underline">Mon email</a></p>
+    </div>
+  </footer>
 </body>
 </html>
